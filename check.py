@@ -8,4 +8,4 @@ me = get("getMe")["result"]; print("BOT", me["username"])
 for ch in ["wro_ua","wro_ua_robota","wro_ua_novyny","wro_ua_vidpochynok","wro_ua_batky","wro_ua_aktsii","wro_ua_ai"]:
     r = get("getChatMember", chat_id="@"+ch, user_id=me["id"])
     res = r.get("result", {})
-    print(ch, res.get("status", r.get("description")), "can_post=", res.get("can_post_messages"))
+    c=get("getChatMemberCount", chat_id="@"+ch).get("result"); print(ch, "subs=",c, res.get("status", r.get("description")), "can_post=", res.get("can_post_messages"))

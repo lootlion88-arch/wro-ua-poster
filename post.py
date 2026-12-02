@@ -33,6 +33,8 @@ for d in sorted(p for p in Q.iterdir() if p.is_dir()):
     except ValueError:
         print("skip bad name", d.name); continue
     if due > now: continue
+    if (d / "card.json").exists() and not any(f.suffix.lower() in (".png",".jpg",".jpeg",".gif",".mp4") for f in d.iterdir()):
+        import subprocess; subprocess.run(["python3", "tools/card.py", str(d)], check=False)
     text = (d / "text.txt").read_text("utf-8").strip() if (d / "text.txt").exists() else ""
     media = next((f for f in d.iterdir() if f.suffix.lower() in (".png", ".jpg", ".jpeg", ".gif", ".mp4")), None)
     chat = "@" + ch

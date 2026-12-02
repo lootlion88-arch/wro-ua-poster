@@ -1,7 +1,7 @@
 """WRO·UA poster: publishes due posts from queue/ via Telegram Bot API.
 Post folder: queue/YYYYMMDD_HHMM_<channel>/ with text.txt and optional image.png/.jpg/.gif/.mp4
 Time is Europe/Warsaw. Channel = username without @ (e.g. wro_ua_aktsii)."""
-import os, json, shutil, pathlib, datetime, urllib.request, mimetypes, uuid
+import time, os, json, shutil, pathlib, datetime, urllib.request, mimetypes, uuid
 from zoneinfo import ZoneInfo
 TOKEN = os.environ["BOT_TOKEN"]; API = f"https://api.telegram.org/bot{TOKEN}/"
 now = datetime.datetime.now(ZoneInfo("Europe/Warsaw"))
@@ -21,6 +21,10 @@ def call(method, fields, file=None):
         return json.load(urllib.request.urlopen(req, timeout=60))
     except urllib.error.HTTPError as e:
         return json.load(e)
+    except (urllib.error.URLError, OSError):
+        time.sleep(10)
+        try: return json.load(urllib.request.urlopen(req, timeout=60))
+        except Exception as e: return {"ok": False, "retry": str(e)}
 
 for d in sorted(p for p in Q.iterdir() if p.is_dir()):
     try:
@@ -41,5 +45,6 @@ for d in sorted(p for p in Q.iterdir() if p.is_dir()):
     else:
         r = call("sendMessage", {"chat_id": chat, "text": text})
     print(d.name, "OK" if r.get("ok") else r)
+    if r.get("retry"): continue
     P.mkdir(exist_ok=True)
     shutil.move(str(d), str(P / (d.name if r.get("ok") else d.name + "_ERROR")))

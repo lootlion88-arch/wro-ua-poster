@@ -1,6 +1,7 @@
 name: WRO-UA poster
 on:
-  schedule: [{cron: "*/10 * * * *"}]
+  schedule:
+    - cron: "3,13,23,33,43,53 * * * *"
   workflow_dispatch:
   push: {branches: [main], paths: ["queue/**"]}
 permissions: {contents: write}

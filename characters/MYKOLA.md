@@ -51,3 +51,11 @@ Character: Pan Mykola — a friendly Ukrainian man, 38, round face, short dark-b
 2. **Grok Imagine:** «зображення → відео» з `mykola_master.png` як референсом + сцена + фраза. Так обличчя не змінюється між серіями.
 3. **Claude:** монтаж, субтитри, кадри місць, фінал з Telegram.
 4. На TikTok — увімкнути мітку «Контент, створений ШІ».
+
+## Голос — постійний блок для КОЖНОГО промпту Grok (з 6.12.2026)
+Пресетів голосу в Grok немає — голос збирається з опису, тому вставляти цей блок дослівно, без змін:
+```
+Warm slightly hoarse mid-low male voice, around 38, energetic and friendly like a cheerful uncle vlogger. Ukrainian surzhyk with strong playful Polish accent, clear pronunciation, lively TikTok rhythm, short pauses, natural breathiness. Pronounce every syllable clearly, do not swallow words.
+```
+Проти «жування» слів: до 6–7 слів на кліп, без чисел, наголоси великими літерами («тШЕба»), паузи в тексті «(pause)».
+Google Flow (Veo) — готові голоси протестовані 6.12, не підходять (ненатуральні). Голос робимо тільки в Grok Imagine.

@@ -11,7 +11,7 @@ jobs:
         run: |
           files=$(gh api repos/$R/pulls/$PR/files --paginate --jq '.[].filename')
           echo "$files"
-          bad=$(echo "$files" | grep -vE '^(queue|inbox)/' || true)
+          bad=$(echo "$files" | grep -vE '^(queue|inbox|studio/frames)/' || true)
           if [ -n "$bad" ]; then echo "Needs manual review: $bad"; exit 0; fi
           gh pr ready $PR -R $R 2>/dev/null || true
           gh pr merge $PR -R $R --squash --delete-branch

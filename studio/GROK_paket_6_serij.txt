@@ -1,0 +1,288 @@
+ПАКЕТ ДЛЯ GROK — Пан Микола, 6 серій = 12 кліпів (ШВИДКИЙ ТЕМП +25%)
+Порядок: спочатку ep16 (Вігілія — вийти до 24.12), далі решта.
+1) Grok Imagine: фото Миколи + промпт КАДРУ → картинка.
+2) Картинка → «Зробити відео» → промпт КЛІПУ.
+3) По 2–3 варіанти кожного кліпу. Якщо все одно повільно — пиши, прискорю на монтажі.
+4) Кліпи кидай пачкою з назвою (напр. «ep16 A»).
+
+============================================================
+ЕПІЗОД 16 — «Зайва тарілка»
+============================================================
+--- ep16 КАДР A ---
+Pan Mykola: Ukrainian man about 40, friendly round face, short dark-brown hair, short beard with grey, warm brown eyes, slightly chubby. ALWAYS wears his dark-navy knitted beanie with a small Ukrainian flag patch (his signature, even indoors).
+Outfit: a festive red Christmas sweater with a white pattern (no text).
+Location: a festive dining room on Christmas Eve: table with white tablecloth, candles, a small Christmas tree, several plates.
+Props: ONE empty white plate in his right hand.
+He picks up the extra plate, puzzled, about to remove it.
+Medium shot, head in the upper third of the frame (bottom third free for subtitles). Exactly two hands. No logos, badges or readable text anywhere except the small Ukrainian flag on the beanie. Vertical 9:16, realistic photo.
+
+Для ChatGPT додай на початку: "Use the attached man as the exact same character: same face, same beard, same build."
+
+--- ep16 КЛІП A (Grok) ---
+SPEECH — say EVERY word, nothing skipped, nothing added. Fast lively pace, pauses between phrases 0.2s max — do NOT speak slowly.
+Use the uploaded image as the exact first frame: same face, clothes, beanie with Ukrainian flag, same place.
+Line 1 (0–2.5s): "А ЦЯ таРІЛка… ДЛЯ кого?!" — puzzled, lifts the plate.
+Line 2 (2.7–5s): "ЗАЙва!" — decisive, turns to take it away.
+After 5s: matching facial expression, silence.
+Voice: Warm slightly hoarse mid-low male voice, around 38, energetic and friendly like a cheerful uncle vlogger. Ukrainian surzhyk with strong playful Polish accent, clear pronunciation. FAST lively pace — about 25% faster than normal speech, energetic, no slow drawl, very short pauses (0.2s max), natural breathiness. Natural real human voice, not a cartoon voice. Say each word clearly and completely. Perfect lip sync.
+Locked-off static camera (or still selfie arm), absolutely no zoom or camera movement. Nothing in the background moves fast.
+Props: ONE empty white plate in his right hand; keeps the same size and never disappears or appears. Exactly two hands.
+Clothes and location stay exactly as in the first frame. No badges, logos or text on clothes except the small flag on the beanie.
+No music, no text, no effects, no laughing at the end. Vertical 9:16, 8 seconds.
+
+--- ep16 КАДР B ---
+Pan Mykola: Ukrainian man about 40, friendly round face, short dark-brown hair, short beard with grey, warm brown eyes, slightly chubby. ALWAYS wears his dark-navy knitted beanie with a small Ukrainian flag patch (his signature, even indoors).
+Outfit: same red Christmas sweater.
+Location: the same festive dining room, the extra plate back on the table.
+Props: no props.
+He stands by the table, opens his arms wide in welcome, warm smile, as if greeting a guest at the door.
+Medium shot, head in the upper third of the frame (bottom third free for subtitles). Exactly two hands. No logos, badges or readable text anywhere except the small Ukrainian flag on the beanie. Vertical 9:16, realistic photo.
+
+Для ChatGPT додай на початку: "Use the attached man as the exact same character: same face, same beard, same build."
+
+--- ep16 КЛІП B (Grok) ---
+SPEECH — say EVERY word, nothing skipped, nothing added. Fast lively pace, pauses between phrases 0.2s max — do NOT speak slowly.
+Use the uploaded image as the exact first frame: same face, clothes, beanie with Ukrainian flag, same place.
+Line 1 (0–2.5s): "Для ГОСтя! ПРОше, сиДАЙ!" — warm, welcoming gesture.
+Line 2 (2.7–5s): "ВеСОлих свят!" — happy, waves.
+After 5s: matching facial expression, silence.
+Voice: Warm slightly hoarse mid-low male voice, around 38, energetic and friendly like a cheerful uncle vlogger. Ukrainian surzhyk with strong playful Polish accent, clear pronunciation. FAST lively pace — about 25% faster than normal speech, energetic, no slow drawl, very short pauses (0.2s max), natural breathiness. Natural real human voice, not a cartoon voice. Say each word clearly and completely. Perfect lip sync.
+Locked-off static camera (or still selfie arm), absolutely no zoom or camera movement. Nothing in the background moves fast.
+Props: no props; keeps the same size and never disappears or appears. Exactly two hands.
+Clothes and location stay exactly as in the first frame. No badges, logos or text on clothes except the small flag on the beanie.
+No music, no text, no effects, no laughing at the end. Vertical 9:16, 8 seconds.
+
+============================================================
+ЕПІЗОД 12 — «Куди пляшку?»
+============================================================
+--- ep12 КАДР A ---
+Pan Mykola: Ukrainian man about 40, friendly round face, short dark-brown hair, short beard with grey, warm brown eyes, slightly chubby. ALWAYS wears his dark-navy knitted beanie with a small Ukrainian flag patch (his signature, even indoors).
+Outfit: black-and-red sports tracksuit with a dark puffer vest over it.
+Location: the bin area of a Polish apartment block courtyard: five coloured recycling bins in a row (yellow, blue, green, brown, black), grey winter day.
+Props: ONE empty glass bottle in his right hand.
+He stands in front of the bins, confused, looking from bin to bin.
+Medium shot, head in the upper third of the frame (bottom third free for subtitles). Exactly two hands. No logos, badges or readable text anywhere except the small Ukrainian flag on the beanie. Vertical 9:16, realistic photo.
+
+Для ChatGPT додай на початку: "Use the attached man as the exact same character: same face, same beard, same build."
+
+--- ep12 КЛІП A (Grok) ---
+SPEECH — say EVERY word, nothing skipped, nothing added. Fast lively pace, pauses between phrases 0.2s max — do NOT speak slowly.
+Use the uploaded image as the exact first frame: same face, clothes, beanie with Ukrainian flag, same place.
+Line 1 (0–2.5s): "КуДИ пляшку?! П'ЯТЬ кольорів!" — confused, points along the bins with his left hand.
+Line 2 (2.7–5s): "Я ж не ХУдожник!" — helpless, shrugs.
+After 5s: matching facial expression, silence.
+Voice: Warm slightly hoarse mid-low male voice, around 38, energetic and friendly like a cheerful uncle vlogger. Ukrainian surzhyk with strong playful Polish accent, clear pronunciation. FAST lively pace — about 25% faster than normal speech, energetic, no slow drawl, very short pauses (0.2s max), natural breathiness. Natural real human voice, not a cartoon voice. Say each word clearly and completely. Perfect lip sync.
+Locked-off static camera (or still selfie arm), absolutely no zoom or camera movement. Nothing in the background moves fast.
+Props: ONE empty glass bottle in his right hand; keeps the same size and never disappears or appears. Exactly two hands.
+Clothes and location stay exactly as in the first frame. No badges, logos or text on clothes except the small flag on the beanie.
+No music, no text, no effects, no laughing at the end. Vertical 9:16, 8 seconds.
+
+--- ep12 КАДР B ---
+Pan Mykola: Ukrainian man about 40, friendly round face, short dark-brown hair, short beard with grey, warm brown eyes, slightly chubby. ALWAYS wears his dark-navy knitted beanie with a small Ukrainian flag patch (his signature, even indoors).
+Outfit: same tracksuit and vest.
+Location: the same bin area.
+Props: no props (the bottle is already thrown away).
+He stands next to the green bin, proud, like a teacher, left hand resting on the green bin lid.
+Medium shot, head in the upper third of the frame (bottom third free for subtitles). Exactly two hands. No logos, badges or readable text anywhere except the small Ukrainian flag on the beanie. Vertical 9:16, realistic photo.
+
+Для ChatGPT додай на початку: "Use the attached man as the exact same character: same face, same beard, same build."
+
+--- ep12 КЛІП B (Grok) ---
+SPEECH — say EVERY word, nothing skipped, nothing added. Fast lively pace, pauses between phrases 0.2s max — do NOT speak slowly.
+Use the uploaded image as the exact first frame: same face, clothes, beanie with Ukrainian flag, same place.
+Line 1 (0–2.5s): "СКЛО — в ЗЕлений! ФАЙно!" — proud, pats the green bin.
+Line 2 (2.7–5s): "Дзєнькую, ПАпа!" — warm, waves.
+After 5s: matching facial expression, silence.
+Voice: Warm slightly hoarse mid-low male voice, around 38, energetic and friendly like a cheerful uncle vlogger. Ukrainian surzhyk with strong playful Polish accent, clear pronunciation. FAST lively pace — about 25% faster than normal speech, energetic, no slow drawl, very short pauses (0.2s max), natural breathiness. Natural real human voice, not a cartoon voice. Say each word clearly and completely. Perfect lip sync.
+Locked-off static camera (or still selfie arm), absolutely no zoom or camera movement. Nothing in the background moves fast.
+Props: no props (the bottle is already thrown away); keeps the same size and never disappears or appears. Exactly two hands.
+Clothes and location stay exactly as in the first frame. No badges, logos or text on clothes except the small flag on the beanie.
+No music, no text, no effects, no laughing at the end. Vertical 9:16, 8 seconds.
+
+============================================================
+ЕПІЗОД 13 — «Ковзанка»
+============================================================
+--- ep13 КАДР A ---
+Pan Mykola: Ukrainian man about 40, friendly round face, short dark-brown hair, short beard with grey, warm brown eyes, slightly chubby. ALWAYS wears his dark-navy knitted beanie with a small Ukrainian flag patch (his signature, even indoors).
+Outfit: bright-blue ski jacket, black gloves, the beanie.
+Location: an outdoor city ice rink at evening, festive lights, other skaters blurred in the background.
+Props: no props.
+He clings to the rink side barrier with both gloved hands, wobbly legs, scared face.
+Medium shot, head in the upper third of the frame (bottom third free for subtitles). Exactly two hands. No logos, badges or readable text anywhere except the small Ukrainian flag on the beanie. Vertical 9:16, realistic photo.
+
+Для ChatGPT додай на початку: "Use the attached man as the exact same character: same face, same beard, same build."
+
+--- ep13 КЛІП A (Grok) ---
+SPEECH — say EVERY word, nothing skipped, nothing added. Fast lively pace, pauses between phrases 0.2s max — do NOT speak slowly.
+Use the uploaded image as the exact first frame: same face, clothes, beanie with Ukrainian flag, same place.
+Line 1 (0–2.5s): "ОйойОЙ! ЛеЧУ!" — scared, legs wobble, both hands on the barrier.
+Line 2 (2.7–5s): "Хто приДУмав лід?!" — outraged, looks at the camera.
+After 5s: matching facial expression, silence.
+Voice: Warm slightly hoarse mid-low male voice, around 38, energetic and friendly like a cheerful uncle vlogger. Ukrainian surzhyk with strong playful Polish accent, clear pronunciation. FAST lively pace — about 25% faster than normal speech, energetic, no slow drawl, very short pauses (0.2s max), natural breathiness. Natural real human voice, not a cartoon voice. Say each word clearly and completely. Perfect lip sync.
+Locked-off static camera (or still selfie arm), absolutely no zoom or camera movement. Nothing in the background moves fast.
+Props: no props; keeps the same size and never disappears or appears. Exactly two hands.
+Clothes and location stay exactly as in the first frame. No badges, logos or text on clothes except the small flag on the beanie.
+No music, no text, no effects, no laughing at the end. Vertical 9:16, 8 seconds.
+
+--- ep13 КАДР B ---
+Pan Mykola: Ukrainian man about 40, friendly round face, short dark-brown hair, short beard with grey, warm brown eyes, slightly chubby. ALWAYS wears his dark-navy knitted beanie with a small Ukrainian flag patch (his signature, even indoors).
+Outfit: same blue ski jacket and gloves.
+Location: the middle of the same rink, festive lights.
+Props: no props.
+Selfie at arm's length while gliding slowly and steadily, big confident smile, free hand thumbs up.
+Medium shot, head in the upper third of the frame (bottom third free for subtitles). Exactly two hands. No logos, badges or readable text anywhere except the small Ukrainian flag on the beanie. Vertical 9:16, realistic photo.
+
+Для ChatGPT додай на початку: "Use the attached man as the exact same character: same face, same beard, same build."
+
+--- ep13 КЛІП B (Grok) ---
+SPEECH — say EVERY word, nothing skipped, nothing added. Fast lively pace, pauses between phrases 0.2s max — do NOT speak slowly.
+Use the uploaded image as the exact first frame: same face, clothes, beanie with Ukrainian flag, same place.
+Line 1 (0–2.5s): "БАРдзо ФАЙно! Я — ЧЕМпіон!" — proud, glides, thumbs up.
+Line 2 (2.7–5s): "Дзєнькую, ПАпа!" — warm, waves.
+After 5s: matching facial expression, silence.
+Voice: Warm slightly hoarse mid-low male voice, around 38, energetic and friendly like a cheerful uncle vlogger. Ukrainian surzhyk with strong playful Polish accent, clear pronunciation. FAST lively pace — about 25% faster than normal speech, energetic, no slow drawl, very short pauses (0.2s max), natural breathiness. Natural real human voice, not a cartoon voice. Say each word clearly and completely. Perfect lip sync.
+Locked-off static camera (or still selfie arm), absolutely no zoom or camera movement. Nothing in the background moves fast.
+Props: no props; keeps the same size and never disappears or appears. Exactly two hands.
+Clothes and location stay exactly as in the first frame. No badges, logos or text on clothes except the small flag on the beanie.
+No music, no text, no effects, no laughing at the end. Vertical 9:16, 8 seconds.
+
+============================================================
+ЕПІЗОД 14 — «Страшний лист»
+============================================================
+--- ep14 КАДР A ---
+Pan Mykola: Ukrainian man about 40, friendly round face, short dark-brown hair, short beard with grey, warm brown eyes, slightly chubby. ALWAYS wears his dark-navy knitted beanie with a small Ukrainian flag patch (his signature, even indoors).
+Outfit: beige knitted cardigan over a white T-shirt, reading glasses on his nose.
+Location: a kitchen table in the morning, an opened envelope on the table, coffee cup.
+Props: ONE official-looking letter (paper sheet, text unreadable) in his right hand.
+He reads the letter, eyes wide in horror, glasses sliding down his nose.
+Medium shot, head in the upper third of the frame (bottom third free for subtitles). Exactly two hands. No logos, badges or readable text anywhere except the small Ukrainian flag on the beanie. Vertical 9:16, realistic photo.
+
+Для ChatGPT додай на початку: "Use the attached man as the exact same character: same face, same beard, same build."
+
+--- ep14 КЛІП A (Grok) ---
+SPEECH — say EVERY word, nothing skipped, nothing added. Fast lively pace, pauses between phrases 0.2s max — do NOT speak slowly.
+Use the uploaded image as the exact first frame: same face, clothes, beanie with Ukrainian flag, same place.
+Line 1 (0–2.5s): "О МАТко… Лист з УРзонду!" — horrified, reads the letter.
+Line 2 (2.7–5s): "Шо я ЗРОбив?!" — panic, grabs his head with his left hand.
+After 5s: matching facial expression, silence.
+Voice: Warm slightly hoarse mid-low male voice, around 38, energetic and friendly like a cheerful uncle vlogger. Ukrainian surzhyk with strong playful Polish accent, clear pronunciation. FAST lively pace — about 25% faster than normal speech, energetic, no slow drawl, very short pauses (0.2s max), natural breathiness. Natural real human voice, not a cartoon voice. Say each word clearly and completely. Perfect lip sync.
+Locked-off static camera (or still selfie arm), absolutely no zoom or camera movement. Nothing in the background moves fast.
+Props: ONE official-looking letter (paper sheet, text unreadable) in his right hand; keeps the same size and never disappears or appears. Exactly two hands.
+Clothes and location stay exactly as in the first frame. No badges, logos or text on clothes except the small flag on the beanie.
+No music, no text, no effects, no laughing at the end. Vertical 9:16, 8 seconds.
+
+--- ep14 КАДР B ---
+Pan Mykola: Ukrainian man about 40, friendly round face, short dark-brown hair, short beard with grey, warm brown eyes, slightly chubby. ALWAYS wears his dark-navy knitted beanie with a small Ukrainian flag patch (his signature, even indoors).
+Outfit: same cardigan and glasses.
+Location: the same kitchen, calm morning light.
+Props: ONE smartphone in his right hand, its screen facing the camera with a blurred translated text.
+He relaxes and laughs, shows the phone to the camera.
+Medium shot, head in the upper third of the frame (bottom third free for subtitles). Exactly two hands. No logos, badges or readable text anywhere except the small Ukrainian flag on the beanie. Vertical 9:16, realistic photo.
+
+Для ChatGPT додай на початку: "Use the attached man as the exact same character: same face, same beard, same build."
+
+--- ep14 КЛІП B (Grok) ---
+SPEECH — say EVERY word, nothing skipped, nothing added. Fast lively pace, pauses between phrases 0.2s max — do NOT speak slowly.
+Use the uploaded image as the exact first frame: same face, clothes, beanie with Ukrainian flag, same place.
+Line 1 (0–2.5s): "Та це ПРОСто нагаДУвання!" — relieved laugh, shows the phone.
+Line 2 (2.7–5s): "Дзєнькую, ПАпа!" — warm, nods.
+After 5s: matching facial expression, silence.
+Voice: Warm slightly hoarse mid-low male voice, around 38, energetic and friendly like a cheerful uncle vlogger. Ukrainian surzhyk with strong playful Polish accent, clear pronunciation. FAST lively pace — about 25% faster than normal speech, energetic, no slow drawl, very short pauses (0.2s max), natural breathiness. Natural real human voice, not a cartoon voice. Say each word clearly and completely. Perfect lip sync.
+Locked-off static camera (or still selfie arm), absolutely no zoom or camera movement. Nothing in the background moves fast.
+Props: ONE smartphone in his right hand, its screen facing the camera with a blurred translated text; keeps the same size and never disappears or appears. Exactly two hands.
+Clothes and location stay exactly as in the first frame. No badges, logos or text on clothes except the small flag on the beanie.
+No music, no text, no effects, no laughing at the end. Vertical 9:16, 8 seconds.
+
+============================================================
+ЕПІЗОД 15 — «Пляшки — то гроші»
+============================================================
+--- ep15 КАДР A ---
+Pan Mykola: Ukrainian man about 40, friendly round face, short dark-brown hair, short beard with grey, warm brown eyes, slightly chubby. ALWAYS wears his dark-navy knitted beanie with a small Ukrainian flag patch (his signature, even indoors).
+Outfit: dark-blue fleece jacket over a grey T-shirt.
+Location: a small kitchen of a Wrocław apartment, daylight, a big pile of empty plastic bottles and cans on the counter.
+Props: ONE big transparent bag full of empty plastic bottles in his right hand.
+He holds the bag, sighs, heading to throw it out.
+Medium shot, head in the upper third of the frame (bottom third free for subtitles). Exactly two hands. No logos, badges or readable text anywhere except the small Ukrainian flag on the beanie. Vertical 9:16, realistic photo.
+
+Для ChatGPT додай на початку: "Use the attached man as the exact same character: same face, same beard, same build."
+
+--- ep15 КЛІП A (Grok) ---
+SPEECH — say EVERY word, nothing skipped, nothing added. Fast lively pace, pauses between phrases 0.2s max — do NOT speak slowly.
+Use the uploaded image as the exact first frame: same face, clothes, beanie with Ukrainian flag, same place.
+Line 1 (0–2.5s): "СТІЛЬки пляшок… На СМІТник!" — tired sigh, lifts the bag.
+Line 2 (2.7–5s): "Шо, НЕ можна?!" — surprised, stops and looks at the camera.
+After 5s: matching facial expression, silence.
+Voice: Warm slightly hoarse mid-low male voice, around 38, energetic and friendly like a cheerful uncle vlogger. Ukrainian surzhyk with strong playful Polish accent, clear pronunciation. FAST lively pace — about 25% faster than normal speech, energetic, no slow drawl, very short pauses (0.2s max), natural breathiness. Natural real human voice, not a cartoon voice. Say each word clearly and completely. Perfect lip sync.
+Locked-off static camera (or still selfie arm), absolutely no zoom or camera movement. Nothing in the background moves fast.
+Props: ONE big transparent bag full of empty plastic bottles in his right hand; keeps the same size and never disappears or appears. Exactly two hands.
+Clothes and location stay exactly as in the first frame. No badges, logos or text on clothes except the small flag on the beanie.
+No music, no text, no effects, no laughing at the end. Vertical 9:16, 8 seconds.
+
+--- ep15 КАДР B ---
+Pan Mykola: Ukrainian man about 40, friendly round face, short dark-brown hair, short beard with grey, warm brown eyes, slightly chubby. ALWAYS wears his dark-navy knitted beanie with a small Ukrainian flag patch (his signature, even indoors).
+Outfit: same fleece jacket.
+Location: next to a bottle return machine in a generic supermarket (no brand logos).
+Props: ONE paper receipt from the machine in his right hand.
+He shows the receipt to the camera with a big greedy happy smile.
+Medium shot, head in the upper third of the frame (bottom third free for subtitles). Exactly two hands. No logos, badges or readable text anywhere except the small Ukrainian flag on the beanie. Vertical 9:16, realistic photo.
+
+Для ChatGPT додай на початку: "Use the attached man as the exact same character: same face, same beard, same build."
+
+--- ep15 КЛІП B (Grok) ---
+SPEECH — say EVERY word, nothing skipped, nothing added. Fast lively pace, pauses between phrases 0.2s max — do NOT speak slowly.
+Use the uploaded image as the exact first frame: same face, clothes, beanie with Ukrainian flag, same place.
+Line 1 (0–2.5s): "ПЛЯШки — то ГРОші!" — delighted, waves the receipt.
+Line 2 (2.7–5s): "Дзєнькую, ПАпа!" — warm, nods.
+After 5s: matching facial expression, silence.
+Voice: Warm slightly hoarse mid-low male voice, around 38, energetic and friendly like a cheerful uncle vlogger. Ukrainian surzhyk with strong playful Polish accent, clear pronunciation. FAST lively pace — about 25% faster than normal speech, energetic, no slow drawl, very short pauses (0.2s max), natural breathiness. Natural real human voice, not a cartoon voice. Say each word clearly and completely. Perfect lip sync.
+Locked-off static camera (or still selfie arm), absolutely no zoom or camera movement. Nothing in the background moves fast.
+Props: ONE paper receipt from the machine in his right hand; keeps the same size and never disappears or appears. Exactly two hands.
+Clothes and location stay exactly as in the first frame. No badges, logos or text on clothes except the small flag on the beanie.
+No music, no text, no effects, no laughing at the end. Vertical 9:16, 8 seconds.
+
+============================================================
+ЕПІЗОД 17 — «CV без RODO»
+============================================================
+--- ep17 КАДР A ---
+Pan Mykola: Ukrainian man about 40, friendly round face, short dark-brown hair, short beard with grey, warm brown eyes, slightly chubby. ALWAYS wears his dark-navy knitted beanie with a small Ukrainian flag patch (his signature, even indoors).
+Outfit: white shirt with a loosened navy tie.
+Location: a cozy café table with a laptop, winter street visible through the window.
+Props: ONE laptop on the table, his right hand on the touchpad.
+He stares at the laptop screen (screen not visible), disappointed, refreshing the inbox.
+Medium shot, head in the upper third of the frame (bottom third free for subtitles). Exactly two hands. No logos, badges or readable text anywhere except the small Ukrainian flag on the beanie. Vertical 9:16, realistic photo.
+
+Для ChatGPT додай на початку: "Use the attached man as the exact same character: same face, same beard, same build."
+
+--- ep17 КЛІП A (Grok) ---
+SPEECH — say EVERY word, nothing skipped, nothing added. Fast lively pace, pauses between phrases 0.2s max — do NOT speak slowly.
+Use the uploaded image as the exact first frame: same face, clothes, beanie with Ukrainian flag, same place.
+Line 1 (0–2.5s): "ЖодНОї відповіДІ!" — disappointed, refreshes, sighs.
+Line 2 (2.7–5s): "Шо НЕ так зі МНОЮ?!" — dramatic, both hands up.
+After 5s: matching facial expression, silence.
+Voice: Warm slightly hoarse mid-low male voice, around 38, energetic and friendly like a cheerful uncle vlogger. Ukrainian surzhyk with strong playful Polish accent, clear pronunciation. FAST lively pace — about 25% faster than normal speech, energetic, no slow drawl, very short pauses (0.2s max), natural breathiness. Natural real human voice, not a cartoon voice. Say each word clearly and completely. Perfect lip sync.
+Locked-off static camera (or still selfie arm), absolutely no zoom or camera movement. Nothing in the background moves fast.
+Props: ONE laptop on the table, his right hand on the touchpad; keeps the same size and never disappears or appears. Exactly two hands.
+Clothes and location stay exactly as in the first frame. No badges, logos or text on clothes except the small flag on the beanie.
+No music, no text, no effects, no laughing at the end. Vertical 9:16, 8 seconds.
+
+--- ep17 КАДР B ---
+Pan Mykola: Ukrainian man about 40, friendly round face, short dark-brown hair, short beard with grey, warm brown eyes, slightly chubby. ALWAYS wears his dark-navy knitted beanie with a small Ukrainian flag patch (his signature, even indoors).
+Outfit: same white shirt, tie now neat, dark blazer on.
+Location: the hallway of a modern office, glass walls, daylight.
+Props: no props.
+Selfie at arm's length before an interview, confident smile, free hand adjusting the tie, then thumbs up.
+Medium shot, head in the upper third of the frame (bottom third free for subtitles). Exactly two hands. No logos, badges or readable text anywhere except the small Ukrainian flag on the beanie. Vertical 9:16, realistic photo.
+
+Для ChatGPT додай на початку: "Use the attached man as the exact same character: same face, same beard, same build."
+
+--- ep17 КЛІП B (Grok) ---
+SPEECH — say EVERY word, nothing skipped, nothing added. Fast lively pace, pauses between phrases 0.2s max — do NOT speak slowly.
+Use the uploaded image as the exact first frame: same face, clothes, beanie with Ukrainian flag, same place.
+Line 1 (0–2.5s): "Додав RODO — клиЧУТЬ!" — proud, thumbs up.
+Line 2 (2.7–5s): "Дзєнькую, ПАпа!" — warm, waves.
+After 5s: matching facial expression, silence.
+Voice: Warm slightly hoarse mid-low male voice, around 38, energetic and friendly like a cheerful uncle vlogger. Ukrainian surzhyk with strong playful Polish accent, clear pronunciation. FAST lively pace — about 25% faster than normal speech, energetic, no slow drawl, very short pauses (0.2s max), natural breathiness. Natural real human voice, not a cartoon voice. Say each word clearly and completely. Perfect lip sync.
+Locked-off static camera (or still selfie arm), absolutely no zoom or camera movement. Nothing in the background moves fast.
+Props: no props; keeps the same size and never disappears or appears. Exactly two hands.
+Clothes and location stay exactly as in the first frame. No badges, logos or text on clothes except the small flag on the beanie.
+No music, no text, no effects, no laughing at the end. Vertical 9:16, 8 seconds.

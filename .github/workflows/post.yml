@@ -14,6 +14,12 @@ jobs:
       - run: |
           sudo apt-get -qq install -y librsvg2-bin >/dev/null
           mkdir -p ~/.local/share/fonts && cp tools/fonts/* ~/.local/share/fonts/ && fc-cache -f >/dev/null
+      - name: Motion covers (only when a cover.json is waiting)
+        run: |
+          if ls queue/*/cover.json >/dev/null 2>&1; then
+            command -v ffmpeg >/dev/null || sudo apt-get -qq install -y ffmpeg >/dev/null || true
+            python3 -m pip install -q --break-system-packages numpy opencv-python-headless pillow || true
+          fi
       - run: python3 post.py
         env: {BOT_TOKEN: "${{ secrets.BOT_TOKEN }}"}
       - run: |

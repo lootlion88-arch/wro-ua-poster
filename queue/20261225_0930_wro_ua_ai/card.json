@@ -1,0 +1,13 @@
+{
+  "icon": "robot",
+  "title": [
+    "Копія чатів",
+    "Лінк на 24 години"
+  ],
+  "rows": [
+    [
+      "Експорт із ChatGPT",
+      "Settings → Data Controls → Export Data"
+    ]
+  ]
+}
